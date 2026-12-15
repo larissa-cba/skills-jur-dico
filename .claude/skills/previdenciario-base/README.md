@@ -18,6 +18,7 @@ dois lugares — e esquecer num deles.
 | `analise-ppp` | análise de PPP recebido no curso do processo, comparação entre versões e validação do cálculo |
 | `analise-rural` | controle vivo da prova do tempo rural e da pesca artesanal: enquadramento como segurado especial em economia familiar, período controvertido, graduação de cada documento e de cada trecho, atualização a cada chegada |
 | `analise-medica` | análise dos documentos médicos em benefício por incapacidade, BPC da pessoa com deficiência, auxílio-acidente e aposentadoria PcD: contrato e fase no Advbox, resumo e papel de cada documento, suficiência do conjunto, se vale juntar conforme a fase, o que pedir e resumo para o sistema |
+| `analise-resultado` | análise do resultado de processo administrativo do INSS: concessão (conferência e diferença de RMI contra a projeção, régua de R$ 100,00), negativa (fundamento, confronto perícia × decisão, se o INSS acertou), recurso decidido (embargos), processos judiciais anteriores, estratégia e resumo da tarefa para o Advbox |
 
 Os caminhos nas skills são relativos: `../previdenciario-base/...`. Funciona tanto
 no repositório do projeto quanto em `~/.claude/skills`, desde que esta pasta fique
